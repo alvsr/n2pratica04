@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nexus Studio — Layout Flexbox Responsivo</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="logo">Nexus.</div>
+      <nav class="nav">
+        <a href="#recursos">Recursos</a>
+        <a href="#planos">Projetos</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-text">
+          <span class="eyebrow">Design &amp; Engenharia Web</span>
+          <h1>Construa interfaces modernas com precisão absoluta.</h1>
+          <p class="hero-description">
+            Um espaço unificado para planejar fluxos, organizar componentes e
+            entregar aplicações responsivas com foco em clareza e velocidade.
+          </p>
+          <div class="hero-buttons">
+            <a href="#recursos" class="btn btn-primary">Começar agora</a>
+            <a href="#contato" class="btn btn-secondary">Ver documentação</a>
+          </div>
+        </div>
+        <div class="hero-image box">
+          <div class="hero-visual-inner">
+            <span class="visual-badge">Flexbox System v2.6</span>
+            <strong>100% Responsivo</strong>
+            <span>Sem Grid · Sem Floats</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="strip" aria-label="Indicadores">
+        <div class="strip-item box">
+          <strong>120+</strong>
+          <span>Componentes</span>
+        </div>
+        <div class="strip-item box">
+          <strong>99.9%</strong>
+          <span>Disponibilidade</span>
+        </div>
+        <div class="strip-item box">
+          <strong>4.9/5</strong>
+          <span>Avaliação média</span>
+        </div>
+        <div class="strip-item box">
+          <strong>&lt; 50ms</strong>
+          <span>Renderização</span>
+        </div>
+      </section>
+
+      <section class="content" id="recursos">
+        <div class="content-header">
+          <h2>Arquitetura do Sistema</h2>
+          <p class="content-subtitle">
+            Módulos independentes organizados com Flexbox aninhado para escalar
+            do desktop ao celular.
+          </p>
+        </div>
+
+        <div class="content-layout">
+          <aside class="sidebar box">
+            <div class="sidebar-inner">
+              <h3>Menu Rápido</h3>
+              <ul class="sidebar-list">
+                <li class="active">Visão Geral</li>
+                <li>Design Tokens</li>
+                <li>Layouts Flex</li>
+                <li>Tipografia</li>
+                <li>Acessibilidade</li>
+                <li>Exportar CSS</li>
+              </ul>
+            </div>
+          </aside>
+
+          <div class="cards">
+            <div class="card-row">
+              <article class="card box card-blue">
+                <span class="card-tag">Layout</span>
+                <h3>Eixo Principal</h3>
+                <p>Controle o fluxo horizontal ou vertical com justify-content.</p>
+              </article>
+              <article class="card box card-teal">
+                <span class="card-tag">Alinhamento</span>
+                <h3>Eixo Cruzado</h3>
+                <p>Centralize elementos facilmente usando align-items.</p>
+              </article>
+              <article class="card box card-indigo">
+                <span class="card-tag">Escala</span>
+                <h3>Espaço Livre</h3>
+                <p>Divida larguras proporcionalmente com flex: 1.</p>
+              </article>
+            </div>
+
+            <div class="card-row">
+              <article class="card box card-slate">
+                <span class="card-tag">Aninhamento</span>
+                <h3>Flexbox dentro de Flexbox</h3>
+                <p>
+                  Cada container organiza apenas seus filhos diretos, permitindo
+                  estruturas complexas e limpas.
+                </p>
+              </article>
+              <article class="card box card-amber">
+                <span class="card-tag">Mobile</span>
+                <h3>Quebra Inteligente</h3>
+                <p>
+                  Combine flex-wrap e media queries para adaptar o layout a
+                  qualquer largura de tela.
+                </p>
+              </article>
+            </div>
+
+            <article class="wide-card box">
+              <div class="wide-card-inner">
+                <span class="card-tag">Destaque</span>
+                <h3>Pronto para produção</h3>
+                <p>
+                  Todo o espaçamento interno usa <code>gap</code>, evitando
+                  margens conflitantes e facilitando a manutenção do código.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" id="contato">
+      <div class="footer-col box">
+        <h4>Produto</h4>
+        <p>Recursos, templates e atualizações contínuas para equipes.</p>
+      </div>
+      <div class="footer-col box">
+        <h4>Empresa</h4>
+        <p>Sobre o estúdio, carreiras abertas e diretrizes de marca.</p>
+      </div>
+      <div class="footer-col box">
+        <h4>Suporte</h4>
+        <p>Central de ajuda, comunidade técnica e status do sistema.</p>
+      </div>
+      <div class="footer-icons">
+        <a href="#" class="icon box" aria-label="GitHub">GH</a>
+        <a href="#" class="icon box" aria-label="LinkedIn">IN</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
